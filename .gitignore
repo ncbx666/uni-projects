@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Data: large files stay out of git
+data/
+*.csv
+*.parquet
+*.zip
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
